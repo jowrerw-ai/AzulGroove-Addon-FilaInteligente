@@ -1,0 +1,178 @@
+{
+  "id": "fila-inteligente-extra",
+  "nome": "Fila inteligente+",
+  "versao": "1.0.0",
+  "autor": "andrsodremiranda",
+  "descricao": "Mais opções para a fila inteligente: baixar músicas novas em lote de tempos em tempos e pré-carregar músicas novas na frente da fila. Usa os seus outros addons (os que buscam e baixam) e escolhe pelo seu gosto.",
+  "capa": "data:image/png;base64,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",
+  "tipo": "fila",
+  "permissoes": [
+    "Não roda programa próprio: usa os seus outros addons para buscar, baixar e abrir músicas",
+    "Envia a esses addons termos de busca feitos dos seus artistas e estilos favoritos",
+    "Guarda as músicas baixadas em Audio\\Automatico, na pasta de downloads do app"
+  ],
+  "opcoes": [
+    {
+      "id": "lote",
+      "nome": "Baixar em lote",
+      "descricao": "De tempos em tempos baixa de uma vez várias músicas novas pelo seu gosto, sem mexer na fila. Elas ficam em ★ Músicas automáticas.",
+      "tipo": "escolha",
+      "padrao": "25",
+      "valores": [
+        {
+          "valor": "0",
+          "nome": "Desligado"
+        },
+        {
+          "valor": "10",
+          "nome": "10 músicas por lote"
+        },
+        {
+          "valor": "25",
+          "nome": "25 músicas por lote"
+        },
+        {
+          "valor": "50",
+          "nome": "50 músicas por lote"
+        },
+        {
+          "valor": "100",
+          "nome": "100 músicas por lote"
+        }
+      ]
+    },
+    {
+      "id": "intervalo",
+      "nome": "Intervalo do lote",
+      "descricao": "De quanto em quanto tempo o app baixa um lote novo (o primeiro começa uns 2 minutos depois de abrir o app).",
+      "tipo": "escolha",
+      "padrao": "60",
+      "valores": [
+        {
+          "valor": "30",
+          "nome": "A cada 30 minutos"
+        },
+        {
+          "valor": "60",
+          "nome": "A cada 1 hora"
+        },
+        {
+          "valor": "120",
+          "nome": "A cada 2 horas"
+        },
+        {
+          "valor": "360",
+          "nome": "A cada 6 horas"
+        },
+        {
+          "valor": "720",
+          "nome": "A cada 12 horas"
+        }
+      ]
+    },
+    {
+      "id": "precarregar",
+      "nome": "Pré-carregar na fila",
+      "descricao": "Mantém esta quantidade de músicas novas já preparadas na frente da fila, para a próxima nunca demorar.",
+      "tipo": "escolha",
+      "padrao": "2",
+      "valores": [
+        {
+          "valor": "0",
+          "nome": "Desligado"
+        },
+        {
+          "valor": "1",
+          "nome": "1 música"
+        },
+        {
+          "valor": "2",
+          "nome": "2 músicas"
+        },
+        {
+          "valor": "3",
+          "nome": "3 músicas"
+        },
+        {
+          "valor": "5",
+          "nome": "5 músicas"
+        },
+        {
+          "valor": "8",
+          "nome": "8 músicas"
+        }
+      ]
+    },
+    {
+      "id": "modo",
+      "nome": "Como pré-carregar",
+      "descricao": "Baixar: a música é baixada antes e toca do computador. Ouvir sem baixar: só deixa o endereço do áudio pronto e toca pela internet.",
+      "tipo": "escolha",
+      "padrao": "baixar",
+      "valores": [
+        {
+          "valor": "baixar",
+          "nome": "Baixar antes (fica na biblioteca)"
+        },
+        {
+          "valor": "stream",
+          "nome": "Ouvir sem baixar (pela internet)"
+        }
+      ]
+    },
+    {
+      "id": "limite",
+      "nome": "Limite de músicas automáticas",
+      "descricao": "Quando a pasta Automatico chega a esse número de arquivos, o lote e o pré-carregamento param (limpe em Configurações → Fila inteligente).",
+      "tipo": "escolha",
+      "padrao": "200",
+      "valores": [
+        {
+          "valor": "50",
+          "nome": "50 arquivos"
+        },
+        {
+          "valor": "100",
+          "nome": "100 arquivos"
+        },
+        {
+          "valor": "200",
+          "nome": "200 arquivos"
+        },
+        {
+          "valor": "300",
+          "nome": "300 arquivos"
+        },
+        {
+          "valor": "500",
+          "nome": "500 arquivos"
+        }
+      ]
+    },
+    {
+      "id": "porartista",
+      "nome": "Músicas por artista",
+      "descricao": "Máximo de músicas do mesmo artista em cada lote ou rodada de pré-carregamento, para variar.",
+      "tipo": "escolha",
+      "padrao": "2",
+      "valores": [
+        {
+          "valor": "1",
+          "nome": "1 por artista"
+        },
+        {
+          "valor": "2",
+          "nome": "2 por artista"
+        },
+        {
+          "valor": "3",
+          "nome": "3 por artista"
+        },
+        {
+          "valor": "5",
+          "nome": "5 por artista"
+        }
+      ]
+    }
+  ]
+}
